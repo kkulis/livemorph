@@ -1,0 +1,13 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Model / HF caches (downloaded on first run)
+.cache/
+*.safetensors
+*.bin
